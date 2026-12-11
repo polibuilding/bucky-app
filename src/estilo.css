@@ -123,3 +123,8 @@ code{font-family:var(--f-num);font-weight:700}
 .pareto-svg .ponto:hover,.pareto-svg .ponto:focus{fill:var(--azul-claro);outline:none}
 .pareto-svg .ponto.escolhido{fill:var(--amarelo);stroke:var(--ink)}
 .pareto-ajuda{margin:6px 0 0;font-size:12px;color:var(--muted);line-height:1.35}
+.links{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.links a{display:inline-block;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--sup);color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}
+.links a:hover,.links a:focus-visible{border-color:var(--azul);background:var(--azul-claro)}
+.rodape-links{margin-top:8px!important}
+.rodape-links a{color:var(--azul-esc,var(--ink));font-weight:600}
